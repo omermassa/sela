@@ -1,0 +1,22 @@
+{
+  "interest": {
+    "bankRate": 3.25,
+    "primeRate": 4.75,
+    "nextDecision": "2027-01-04T00:00:00Z",
+    "lastPublished": "2026-11-23T15:59:58.253Z"
+  },
+  "dollar": {
+    "rate": 3.269,
+    "change": -0.6080875646093037,
+    "lastUpdate": "2026-12-08T13:24:05.2542648Z"
+  },
+  "cpi": {
+    "value": 105.2,
+    "monthlyChange": -0.1,
+    "yearlyChange": 1.1,
+    "month": 10,
+    "monthName": "אוקטובר",
+    "year": 2026
+  },
+  "updatedAt": "2026-12-09T08:31:56.271Z"
+}
