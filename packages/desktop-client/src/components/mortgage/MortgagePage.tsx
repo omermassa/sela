@@ -12,6 +12,7 @@ import { AssumptionsPanel } from './AssumptionsPanel';
 import { BalanceChart } from './BalanceChart';
 import { CompareSection } from './CompareSection';
 import { DashboardSection } from './DashboardSection';
+import { EconomicTicker } from './EconomicTicker';
 import { ExportButtons } from './ExportButtons';
 import { MixToolbar } from './MixToolbar';
 import { ScheduleSection } from './ScheduleSection';
@@ -46,6 +47,10 @@ export function MortgagePage() {
             'Build your mortgage mix from tracks, see the monthly payment and the total cost, and save the mixes you want to compare.',
           )}
         </Text>
+
+        <EconomicTicker />
+
+      
 
         <MixToolbar
           saved={mixes.saved}
