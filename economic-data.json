@@ -6,17 +6,17 @@
     "lastPublished": "2026-11-23T15:59:58.253Z"
   },
   "dollar": {
-    "rate": 3.314,
-    "change": -0.3607937462417318,
-    "lastUpdate": "2026-12-14T13:24:03.9123649Z"
+    "rate": 3.356,
+    "change": 1.2673506336753169,
+    "lastUpdate": "2026-12-15T13:24:04.6339504Z"
   },
   "cpi": {
-    "value": 105.2,
-    "monthlyChange": -0.1,
-    "yearlyChange": 1.1,
-    "month": 10,
-    "monthName": "אוקטובר",
+    "value": 105,
+    "monthlyChange": -0.2,
+    "yearlyChange": 1.4,
+    "month": 11,
+    "monthName": "נובמבר",
     "year": 2026
   },
-  "updatedAt": "2026-12-15T11:58:58.645Z"
+  "updatedAt": "2026-12-16T05:53:55.699Z"
 }
