@@ -1,9 +1,9 @@
 {
   "interest": {
-    "bankRate": 3.25,
-    "primeRate": 4.75,
+    "bankRate": 1.5,
+    "primeRate": 3,
     "nextDecision": "2027-01-04T00:00:00Z",
-    "lastPublished": "2026-11-23T15:59:58.253Z"
+    "lastPublished": "2026-12-29T23:43:10.007Z"
   },
   "dollar": {
     "rate": 3.321,
@@ -18,5 +18,5 @@
     "monthName": "נובמבר",
     "year": 2026
   },
-  "updatedAt": "2026-12-29T17:11:30.708Z"
+  "updatedAt": "2026-12-29T23:30:12.945Z"
 }
